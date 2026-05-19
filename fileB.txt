@@ -1,2 +1,2 @@
 this is fileB
-changing FeatureA
+changing FeatureA ....
